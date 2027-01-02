@@ -1,5 +1,5 @@
 import { Platform, Pressable } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { TailwindResolver } from "@/components/TailwindResolver";
 import { Text } from "@/components/ui/Text";
 import { useMenuIconColors } from "@/lib/useMenuIconColors";

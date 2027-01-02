@@ -3,7 +3,7 @@ import type { BookmarkActionController } from "@/components/bookmarks/card/use-b
 import { useTranslation } from "@/lib/i18n/hooks";
 import { useColorScheme } from "@/lib/useColorScheme";
 import { MenuView } from "@react-native-menu/menu";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { Ellipsis, ShareIcon, Star } from "lucide-react-native";
 import { ActivityIndicator, Platform, Pressable, View } from "react-native";
 

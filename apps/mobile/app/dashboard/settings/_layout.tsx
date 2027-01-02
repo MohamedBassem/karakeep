@@ -59,6 +59,10 @@ export default function SettingsLayout() {
         options={{ title: t("headers.open_bookmarks_in") }}
       />
       <Stack.Screen
+        name="behavior"
+        options={{ title: t("settings.behavior_group") }}
+      />
+      <Stack.Screen
         name="reader-settings"
         options={{ title: t("headers.text_and_layout") }}
       />

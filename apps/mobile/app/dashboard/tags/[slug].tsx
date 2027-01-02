@@ -1,5 +1,5 @@
 import { Alert, Platform, View, Pressable } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
 import { useBookmarkListLayoutMenu } from "@/components/bookmarks/BookmarkListHeader";

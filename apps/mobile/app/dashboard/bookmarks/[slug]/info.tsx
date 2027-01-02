@@ -12,7 +12,7 @@ import {
   KeyboardAwareScrollView,
   KeyboardGestureArea,
 } from "react-native-keyboard-controller";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
 import AttachmentBox from "@/components/bookmarks/AttachmentBox";

@@ -18,7 +18,6 @@ import {
   SettingsNavigationRow,
   SettingsScreen,
   SettingsSeparator,
-  SettingsToggleRow,
   SettingsValueRow,
 } from "@/components/settings/settings-list";
 import { UserProfileHeader } from "@/components/settings/UserProfileHeader";
@@ -38,7 +37,6 @@ import {
   getTranslatedUploadQualityLabel,
 } from "@/lib/settings-display";
 import useAppSettings from "@/lib/settings";
-import { useUpdateUserSettingsOptimistic } from "@/lib/userSettings";
 import { useMutation, useQuery } from "@tanstack/react-query";
 
 import { langNameMappings } from "@karakeep/shared/langs";
@@ -54,8 +52,6 @@ export default function Settings() {
   const actions = useCommonActions();
   const offlineLibrary = useOfflineLibrary(getOfflineLibraryScope(settings));
   const { data, error } = useQuery(api.users.whoami.queryOptions());
-  const { data: userSettings } = useQuery(api.users.settings.queryOptions());
-  const updateUserSettings = useUpdateUserSettingsOptimistic();
   const { data: serverVersion } = useServerVersion();
   const clientConfig = useClientConfig();
   const showSubscription =
@@ -190,15 +186,9 @@ export default function Settings() {
           value={getBookmarkViewLabels()[settings.defaultBookmarkView]}
         />
         <SettingsSeparator />
-        <SettingsToggleRow
-          disabled={!userSettings}
-          label={t("settings.show_archived")}
-          onValueChange={(show) =>
-            updateUserSettings({
-              archiveDisplayBehaviour: show ? "show" : "hide",
-            })
-          }
-          value={userSettings?.archiveDisplayBehaviour === "show"}
+        <SettingsNavigationRow
+          label={t("settings.behavior_group")}
+          onPress={() => router.push("/dashboard/settings/behavior")}
         />
         <SettingsSeparator />
         <SettingsNavigationRow

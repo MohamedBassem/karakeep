@@ -7,7 +7,7 @@ import {
 } from "react-native-safe-area-context";
 import { BlurView } from "expo-blur";
 import { GlassView } from "expo-glass-effect";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { useRouter } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
 import { TailwindResolver } from "@/components/TailwindResolver";

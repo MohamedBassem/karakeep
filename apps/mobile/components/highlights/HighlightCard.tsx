@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { ActivityIndicator, Alert, Pressable, View } from "react-native";
 import { Directory, File, Paths } from "expo-file-system";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { useRouter } from "expo-router";
 import * as Sharing from "expo-sharing";
 import { AppIcon } from "@/components/ui/AppIcon";

@@ -545,6 +545,7 @@
     "reader_group": "Reader",
     "reader_text_layout": "Text and layout",
     "behavior_group": "Behavior",
+    "haptic_feedback": "Haptic Feedback",
     "uploads_image_quality": "Image quality",
     "uploads_hint": "This controls image compression when adding an image bookmark.",
     "uploads_data_saver": "Data Saver",

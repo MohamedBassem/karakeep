@@ -55,6 +55,7 @@ const zSettingsSchema = z.object({
   tagSortOrder: z.enum(["usage", "name"]).optional().default("usage"),
   showNotes: z.boolean().optional().default(false),
   keepScreenOnWhileReading: z.boolean().optional().default(false),
+  hapticFeedback: z.boolean().optional().default(true),
   // Wide iOS windows show a sidebar instead of the tab bar unless this is off.
   showSidebar: z.boolean().optional().default(true),
   // Set once people have saved through the share sheet, or have seen or
@@ -100,6 +101,7 @@ const useSettings = create<AppSettingsState>((set, get) => ({
       tagSortOrder: "usage",
       showNotes: false,
       keepScreenOnWhileReading: false,
+      hapticFeedback: true,
       showSidebar: true,
       shareSheetTipSeen: false,
       onboardingSeen: false,

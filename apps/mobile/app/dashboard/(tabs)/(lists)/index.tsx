@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState } from "react";
 import { FlatList, Platform, Pressable, View } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { Link, router, Stack, useFocusEffect } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
 import { PendingListInvitations } from "@/components/lists/pending-list-invitations";

@@ -1,5 +1,5 @@
 import { Pressable, View } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { Text } from "@/components/ui/Text";
 
 export function SegmentedControl<T extends string>({

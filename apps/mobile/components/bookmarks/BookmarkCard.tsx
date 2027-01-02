@@ -19,7 +19,7 @@ import type { ComponentProps } from "react";
 import { Linking, Platform, Pressable, View } from "react-native";
 import type { SwipeableMethods } from "react-native-gesture-handler/ReanimatedSwipeable";
 import ReanimatedSwipeable from "react-native-gesture-handler/ReanimatedSwipeable";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import type { MenuAction } from "@react-native-menu/menu";
 import type { LucideIcon } from "lucide-react-native";
 import {

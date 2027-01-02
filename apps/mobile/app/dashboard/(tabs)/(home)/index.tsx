@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Platform, View } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import * as Clipboard from "expo-clipboard";
 import { router, Stack } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";

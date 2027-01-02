@@ -7,7 +7,7 @@ import {
   Pressable,
   View,
 } from "react-native";
-import * as Haptics from "expo-haptics";
+import * as Haptics from "@/lib/haptics";
 import { Link, router, Stack } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
 import QueryPageState from "@/components/QueryPageState";
